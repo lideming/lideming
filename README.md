@@ -93,6 +93,6 @@ HDD | 1 TB (Seagate, SMR, with [lvmcache](https://man7.org/linux/man-pages/man7/
 
 <small>
 
-Latest update: `2026-11-22T10:07:08.574Z` ([by GitHub Actions](https://github.com/lideming/lideming/tree/ci)).
+Latest update: `2026-12-08T13:35:04.103Z` ([by GitHub Actions](https://github.com/lideming/lideming/tree/ci)).
 
 </small>
